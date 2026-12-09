@@ -15,7 +15,8 @@ ________________________________________<br>
 •	Copper straight-through cables for LAN links; Serial DCE/DTE cable for WAN link <br>
 ________________________________________<br>
 # Network Topology Diagram
-(Insert your Packet Tracer screenshot showing R1—S1—PC1/PC2 and R2—S2—PC3/PC4, plus R1–R2 Serial link S0/0/0.)<br>
+<img width="1897" height="1017" alt="image" src="https://github.com/user-attachments/assets/4fe1048c-8d63-40c7-9e67-e915ddd1c62d" />
+
 ________________________________________<br>
 Addressing Table (from activity)<br>
 Device	Interface	IP Address	Subnet Mask	Default Gateway<br>
@@ -112,9 +113,25 @@ ________________________________________<br>
 ________________________________________<br>
 # Output (Attach Screenshots)
 •	show ip interface brief on R1 and R2 (after configuration)<br>
+<img width="889" height="159" alt="1" src="https://github.com/user-attachments/assets/7bc2f11b-9992-4d80-a7ad-a66af33f4716" />
+<img width="892" height="155" alt="2" src="https://github.com/user-attachments/assets/ae0336e2-3440-4cf8-b5cf-89ce5fc99996" />
+
+
 •	show ip route on R1 and R2<br>
+<img width="802" height="359" alt="3" src="https://github.com/user-attachments/assets/5271c9a2-11b7-4fb5-9997-0093a6f3f1e6" />
+<img width="912" height="330" alt="4" src="https://github.com/user-attachments/assets/9cf3e84c-3012-4f8a-8b98-b0f492fbf352" />
+
+
 •	Successful ping PC1 → PC4; R2 → PC2<br>
+<img width="875" height="224" alt="5" src="https://github.com/user-attachments/assets/47694947-c7a3-4cbf-b77d-8413b5bf1fda" />
+<img width="895" height="135" alt="6" src="https://github.com/user-attachments/assets/5f24e867-b13e-4247-884b-8c4e8df029b4" />
+
+
 •	Interface up messages after no shutdown on each link <br>
+<img width="1410" height="859" alt="7" src="https://github.com/user-attachments/assets/c3f2a605-599f-476d-9f69-92572a0857c8" />
+<img width="1552" height="657" alt="8" src="https://github.com/user-attachments/assets/4cedd289-779c-4c60-833b-657bd7ac1a64" />
+
+
 ________________________________________<br>
 # Result
 R1 and R2 were configured with correct IPv4 addresses and interface descriptions, links were brought up, routing tables showed connected networks, and end-to-end connectivity between PCs across the WAN link was verified using pings. The configurations were saved to NVRAM for persistence.<br>
